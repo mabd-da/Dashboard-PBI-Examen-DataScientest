@@ -42,7 +42,10 @@ Data Analyst | DataScientest
 
 
 
-\[!\[Call Center Dashboard KPIs](screenshots/dashboard.png)](Exam\_PBI\_Call\_Center\_Mélyssa Abdou.pbix)
+## Aperçu du Dashboard
+
+![Call Center Dashboard](screenshots/dashboard.png)
+
 
 
 
