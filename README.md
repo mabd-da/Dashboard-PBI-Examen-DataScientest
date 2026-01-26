@@ -1,10 +1,6 @@
 # Dashboard Power BI - Call Center Analysis
 
-
-
 Dashboard d'examen DataScientest analysant les performances d'un Call Center (2018-2021).
-
-
 
 ## KPIs Principaux
 
@@ -13,8 +9,6 @@ Dashboard d'examen DataScientest analysant les performances d'un Call Center (20
 - **Average Call Duration\*\* : Durée moyenne des appels
 
 - \*\*SLA Compliance\*\* : Respect des accords de niveau de service
-
-
 
 ## Données
 
@@ -32,15 +26,11 @@ Dashboard d'examen DataScientest analysant les performances d'un Call Center (20
 
 2\. Power BI Desktop (gratuit)
 
-
-
 ## Auteur
 
 \*\*Mélyssa Abdou\*\*  
 
 Data Analyst | DataScientest
-
-
 
 ## Aperçu du Dashboard
 
